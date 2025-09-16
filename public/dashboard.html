@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RedPulse Dashboard</title>
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+    <header>
+        <h1>Welcome to RedPulse</h1>
+        <nav>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="profile.html">Profile</a></li>
+                <li><a href="logout.html">Logout</a></li>
+            </ul>
+        </nav>
+    </header>
+    <main>
+        <section>
+            <h2>Your Dashboard</h2>
+            <div id="user-info">
+                <p>Name: <span id="user-name"></span></p>
+                <p>Blood Group: <span id="user-blood-group"></span></p>
+                <p>Locality: <span id="user-locality"></span></p>
+                <p>Role: <span id="user-role"></span></p>
+            </div>
+            <div id="matching-suggestions">
+                <h3>Matching Suggestions</h3>
+                <ul id="suggestions-list">
+                    <!-- Matching suggestions will be populated here -->
+                </ul>
+            </div>
+            <div id="donation-history">
+                <h3>Your Donation History</h3>
+                <ul id="donation-list">
+                    <!-- Donation history will be populated here -->
+                </ul>
+            </div>
+        </section>
+    </main>
+    <footer>
+        <p>&copy; 2023 RedPulse. All rights reserved.</p>
+    </footer>
+    <script src="app.js"></script>
+</body>
+</html>

@@ -1,0 +1,19 @@
+{
+  "version": 2,
+  "builds": [
+    {
+      "src": "src/app.js",
+      "use": "@vercel/node"
+    }
+  ],
+  "routes": [
+    {
+      "src": "/(.*)",
+      "dest": "public/$1"
+    }
+  ],
+  "env": {
+    "DATABASE_URL": "your_database_url_here",
+    "EMAIL_SERVICE_API_KEY": "your_email_service_api_key_here"
+  }
+}
